@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LumaTap Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the LumaTap Android TV remote app." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050808;
+      --card: #0c1416;
+      --text: #e8eef0;
+      --muted: #9aa7ad;
+      --accent: #14ffec;
+      --border: rgba(20, 255, 236, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(20, 255, 236, 0.12), transparent 55%), var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 22px;
+      box-shadow: 0 0 40px rgba(20, 255, 236, 0.08);
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; color: var(--accent); }
+    h2 { margin: 1.6rem 0 0.5rem; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.25rem; }
+    a { color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; margin: 0.75rem 0; font-size: 0.92rem; }
+    th, td { border: 1px solid rgba(255,255,255,0.12); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { color: var(--accent); }
+    ul { padding-left: 1.2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — LumaTap</h1>
+    <p class="meta">Last updated: July 12, 2026 · Package: com.rambo.lumacore<br />
+      Independent app — not affiliated with Roku, VIZIO, Google, or YouTube.</p>
+
+    <h2>1. Summary</h2>
+    <p>LumaTap is a local TV remote and wake-alarm app. Most features talk only to TVs on your Wi‑Fi. We do not run ads, analytics SDKs, or sell personal data. Optional voice and YouTube features may contact Google services, as described below.</p>
+
+    <h2>2. Information we process</h2>
+    <h3>On your device only</h3>
+    <p>Preferences such as selected TV IP/name/type, layout and theme, wake-alarm settings, and optional saved YouTube video metadata are stored on the phone. They are removed if you clear app data or uninstall.</p>
+
+    <h3>Local network (your TV)</h3>
+    <p>Discovery and control use your local network (Roku ECP over HTTP on the LAN; Vizio SmartCast-style HTTPS on the LAN). Commands are not sent to a LumaTap cloud backend.</p>
+
+    <h3>Microphone (optional)</h3>
+    <p>If you use voice control, Android’s speech recognizer may process audio through Google’s speech services. Recording starts only when you tap the mic. LumaTap does not record in the background. Recognized text is used to send remote commands to your TV.</p>
+
+    <h3>YouTube (optional)</h3>
+    <p>Wake-video search queries go to Google’s YouTube Data API. Playback may load content from YouTube. See Google’s privacy policy and YouTube terms.</p>
+
+    <h3>Alarms</h3>
+    <p>User-armed TV wake alarms use Android exact alarms (with your permission), may re-arm after reboot, and may briefly hold a wake lock while powering on the TV.</p>
+
+    <h2>3. Third parties</h2>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">YouTube Terms of Service</a></li>
+    </ul>
+    <p>LumaTap does not include advertising or analytics SDKs in its shipping configuration.</p>
+
+    <h2>4. Android permissions</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Internet / network state</td><td>LAN TV control; optional Google/YouTube HTTPS</td></tr>
+        <tr><td>Microphone</td><td>Optional voice commands (user-initiated)</td></tr>
+        <tr><td>Vibrate</td><td>Optional haptics</td></tr>
+        <tr><td>Alarms &amp; reminders</td><td>Fire user-set TV wake time when app is closed</td></tr>
+        <tr><td>Boot completed</td><td>Re-arm wake alarms after reboot</td></tr>
+        <tr><td>Wake lock</td><td>Finish TV wake sequence</td></tr>
+        <tr><td>Notifications</td><td>System alerts / phone fallback when needed</td></tr>
+      </tbody>
+    </table>
+    <p>We do not use the restricted <code>USE_EXACT_ALARM</code> permission.</p>
+
+    <h2>5. Your choices</h2>
+    <p>Deny mic, notifications, or alarms in system settings; clear app data or uninstall to remove local storage; skip YouTube search or voice if you prefer not to use Google for those features.</p>
+
+    <h2>6. Contact</h2>
+    <p>Use the developer contact email on the Google Play listing for LumaTap.</p>
+
+    <p class="meta">Also available in the app: Settings → Privacy &amp; legal.</p>
+  </main>
+</body>
+</html>
